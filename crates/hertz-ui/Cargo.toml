@@ -1,0 +1,12 @@
+[package]
+name="hertz-ui"
+version.workspace=true
+edition.workspace=true
+license.workspace=true
+repository.workspace=true
+rust-version.workspace=true
+description="Backend-neutral UI model and renderer contracts for Hertz."
+[lib]
+path="src/lib.rs"
+[lints]
+workspace=true
